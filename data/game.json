@@ -356,7 +356,7 @@
    "cls": "Pickaxe",
    "name": "pickaxe",
    "cat": "quest",
-   "desc": "This is a sturdy and heavy tool for breaking rocks. Tap a dark gold vein in a Caves wall while carrying it to dig the ore out. You don't need to equip the pickaxe to mine with it, but it can probably be equipped as a weapon in a pinch.",
+   "desc": "This is a sturdy and heavy tool for breaking rocks. Tap a dark gold vein or a metal ore vein in a Caves wall while carrying it to dig the ore out: harder metals take more swings, and every swing is hungry work. You don't need to equip the pickaxe to mine with it, but it can probably be equipped as a weapon in a pinch.",
    "ability_name": "pierce",
    "img": "img/items/pickaxe.png",
    "sprite": 468
@@ -1536,6 +1536,36 @@
    }
   },
   {
+   "id": "bonebreaker",
+   "cls": "Bonebreaker",
+   "name": "bonebreaker",
+   "cat": "melee",
+   "desc": "A flanged mace with a heavy, spiked head built to crack shells, plates and bones. It hits a little softer than a mace, but every hit permanently cracks 1 point off the target's armor, up to 5.",
+   "img": "img/items/bonebreaker.png",
+   "sprite": 532,
+   "stats": {
+    "kg": 1.6,
+    "min": 3,
+    "max": 10,
+    "lvlMin": 1,
+    "lvlMax": 2,
+    "delay": 1.14,
+    "weight": "Medium"
+   },
+   "family": "blunt",
+   "pierce": 0.5,
+   "variants": {
+    "tin": "img/metals/bonebreaker_tin.png",
+    "copper": "img/metals/bonebreaker_copper.png",
+    "bronze": "img/metals/bonebreaker_bronze.png",
+    "iron": "img/metals/bonebreaker_iron.png",
+    "steel": "img/metals/bonebreaker_steel.png",
+    "titanium": "img/metals/bonebreaker_titanium.png",
+    "tungsten": "img/metals/bonebreaker_tungsten.png",
+    "obsidian": "img/metals/bonebreaker_obsidian.png"
+   }
+  },
+  {
    "id": "buckler",
    "cls": "Buckler",
    "name": "buckler",
@@ -1755,6 +1785,36 @@
     "titanium": "img/metals/flail_titanium.png",
     "tungsten": "img/metals/flail_tungsten.png",
     "obsidian": "img/metals/flail_obsidian.png"
+   }
+  },
+  {
+   "id": "galecrossbow",
+   "cls": "GaleCrossbow",
+   "name": "gale crossbow",
+   "cat": "melee",
+   "desc": "A heavy crossbow strung with a cord that howls when it looses. It is slower than a crossbow, but its hits, from the darts it fires or its own bashes, pin the target in place for a turn and blow an adjacent enemy back a tile.",
+   "img": "img/items/galecrossbow.png",
+   "sprite": 538,
+   "stats": {
+    "kg": 4.0,
+    "min": 5,
+    "max": 20,
+    "lvlMin": 1,
+    "lvlMax": 4,
+    "delay": 1.72,
+    "weight": "Heavy"
+   },
+   "family": "ranged",
+   "pierce": 0.2,
+   "variants": {
+    "tin": "img/metals/galecrossbow_tin.png",
+    "copper": "img/metals/galecrossbow_copper.png",
+    "bronze": "img/metals/galecrossbow_bronze.png",
+    "iron": "img/metals/galecrossbow_iron.png",
+    "steel": "img/metals/galecrossbow_steel.png",
+    "titanium": "img/metals/galecrossbow_titanium.png",
+    "tungsten": "img/metals/galecrossbow_tungsten.png",
+    "obsidian": "img/metals/galecrossbow_obsidian.png"
    }
   },
   {
@@ -2009,6 +2069,36 @@
     "titanium": "img/metals/handaxe_titanium.png",
     "tungsten": "img/metals/handaxe_tungsten.png",
     "obsidian": "img/metals/handaxe_obsidian.png"
+   }
+  },
+  {
+   "id": "headsman",
+   "cls": "Headsman",
+   "name": "headsman",
+   "cat": "melee",
+   "desc": "An executioner's axe with a broad, crescent blade. It is slow to swing, but a kill with it takes no time, and the next swing within 2 turns hits half again as hard.",
+   "img": "img/items/headsman.png",
+   "sprite": 531,
+   "stats": {
+    "kg": 2.6,
+    "min": 5,
+    "max": 18,
+    "lvlMin": 1,
+    "lvlMax": 4,
+    "delay": 1.42,
+    "weight": "Heavy"
+   },
+   "family": "axes",
+   "pierce": 0.4,
+   "variants": {
+    "tin": "img/metals/headsman_tin.png",
+    "copper": "img/metals/headsman_copper.png",
+    "bronze": "img/metals/headsman_bronze.png",
+    "iron": "img/metals/headsman_iron.png",
+    "steel": "img/metals/headsman_steel.png",
+    "titanium": "img/metals/headsman_titanium.png",
+    "tungsten": "img/metals/headsman_tungsten.png",
+    "obsidian": "img/metals/headsman_obsidian.png"
    }
   },
   {
@@ -2297,7 +2387,7 @@
    "cls": "MagicTome",
    "name": "magic tome",
    "cat": "melee",
-   "desc": "A heavy spellbook bound in worn leather, held open in one hand. Its pages hold spells that can be cast again and again, each needing time to recover between casts. It makes a poor club.\n\nHeroes other than the Mage need _magic proficiency 1_ to make sense of it (wand kills train magic). A spare tome can be _deciphered_: for most heroes this takes 10 turns and grants a level of magic proficiency; for the Mage it takes 5 turns, raises _every_ spell his own tome knows by one rank and has a _50% chance_ to teach it a new spell. Every shop stocks a spare tome.",
+   "desc": "A heavy spellbook bound in worn leather, held open in one hand. Its spells can be cast again and again, each needing time to recover. It makes a poor club.\n\nOther heroes need _magic proficiency 1_ to use it. A spare tome can be _deciphered_ for magic proficiency, or by the Mage to strengthen his own tome. Every shop stocks one. Details are in the Adventurer's Guide (Proficiency).",
    "stats_desc": "Tap the tome to choose a spell to cast.",
    "img": "img/items/magictome.png",
    "sprite": 102
@@ -2331,6 +2421,36 @@
     "titanium": "img/metals/maul_titanium.png",
     "tungsten": "img/metals/maul_tungsten.png",
     "obsidian": "img/metals/maul_obsidian.png"
+   }
+  },
+  {
+   "id": "mercy",
+   "cls": "Mercy",
+   "name": "mercy",
+   "cat": "melee",
+   "desc": "A slim, wicked misericorde made for ending suffering. It cuts a little softer than a dirk, but any enemy it leaves below a fifth of its health is finished on the spot (bosses excepted), and a kill with it takes no time at all.",
+   "img": "img/items/mercy.png",
+   "sprite": 530,
+   "stats": {
+    "kg": 0.5,
+    "min": 1,
+    "max": 4,
+    "lvlMin": 1,
+    "lvlMax": 1,
+    "delay": 0.67,
+    "weight": "Light"
+   },
+   "family": "daggers",
+   "pierce": 0.25,
+   "variants": {
+    "tin": "img/metals/mercy_tin.png",
+    "copper": "img/metals/mercy_copper.png",
+    "bronze": "img/metals/mercy_bronze.png",
+    "iron": "img/metals/mercy_iron.png",
+    "steel": "img/metals/mercy_steel.png",
+    "titanium": "img/metals/mercy_titanium.png",
+    "tungsten": "img/metals/mercy_tungsten.png",
+    "obsidian": "img/metals/mercy_obsidian.png"
    }
   },
   {
@@ -2424,6 +2544,36 @@
     "titanium": "img/metals/pike_titanium.png",
     "tungsten": "img/metals/pike_tungsten.png",
     "obsidian": "img/metals/pike_obsidian.png"
+   }
+  },
+  {
+   "id": "pilgrimsstaff",
+   "cls": "PilgrimsStaff",
+   "name": "pilgrim's staff",
+   "cat": "melee",
+   "desc": "A light walking staff wrapped in prayer cloth and capped with a crystal. It hits softly, but every hit on an enemy feeds your magic: wands gain an eighth of a charge, magic tome spells come back a turn sooner, and a holy tome recharges a little.",
+   "img": "img/items/pilgrimsstaff.png",
+   "sprite": 534,
+   "stats": {
+    "kg": 1.4,
+    "min": 2,
+    "max": 8,
+    "lvlMin": 1,
+    "lvlMax": 2,
+    "delay": 1.07,
+    "weight": "Medium"
+   },
+   "family": "staves",
+   "pierce": 0.2,
+   "variants": {
+    "tin": "img/metals/pilgrimsstaff_tin.png",
+    "copper": "img/metals/pilgrimsstaff_copper.png",
+    "bronze": "img/metals/pilgrimsstaff_bronze.png",
+    "iron": "img/metals/pilgrimsstaff_iron.png",
+    "steel": "img/metals/pilgrimsstaff_steel.png",
+    "titanium": "img/metals/pilgrimsstaff_titanium.png",
+    "tungsten": "img/metals/pilgrimsstaff_tungsten.png",
+    "obsidian": "img/metals/pilgrimsstaff_obsidian.png"
    }
   },
   {
@@ -2587,6 +2737,36 @@
    }
   },
   {
+   "id": "serpentchain",
+   "cls": "SerpentChain",
+   "name": "serpent chain",
+   "cat": "melee",
+   "desc": "A long length of chain ending in a fanged iron head. It reaches 3 tiles and hits softer than a whip, but each hit lashes on to a second enemy within 2 tiles of the first for half the damage.",
+   "img": "img/items/serpentchain.png",
+   "sprite": 537,
+   "stats": {
+    "kg": 0.8,
+    "min": 1,
+    "max": 5,
+    "lvlMin": 1,
+    "lvlMax": 1,
+    "delay": 0.83,
+    "weight": "Light"
+   },
+   "family": "flexible",
+   "pierce": 0.1,
+   "variants": {
+    "tin": "img/metals/serpentchain_tin.png",
+    "copper": "img/metals/serpentchain_copper.png",
+    "bronze": "img/metals/serpentchain_bronze.png",
+    "iron": "img/metals/serpentchain_iron.png",
+    "steel": "img/metals/serpentchain_steel.png",
+    "titanium": "img/metals/serpentchain_titanium.png",
+    "tungsten": "img/metals/serpentchain_tungsten.png",
+    "obsidian": "img/metals/serpentchain_obsidian.png"
+   }
+  },
+  {
    "id": "shortsword",
    "cls": "Shortsword",
    "name": "shortsword",
@@ -2636,8 +2816,8 @@
     "delay": 0.67,
     "weight": "Light"
    },
-   "family": "polearms",
-   "pierce": 0.35,
+   "family": "axes",
+   "pierce": 0.4,
    "variants": {
     "tin": "img/metals/sickle_tin.png",
     "copper": "img/metals/sickle_copper.png",
@@ -2744,6 +2924,66 @@
    }
   },
   {
+   "id": "thornwall",
+   "cls": "Thornwall",
+   "name": "thornwall",
+   "cat": "melee",
+   "desc": "A round shield studded with iron thorns. It blocks a little less than a round shield, but anything that strikes you in melee while you carry it is torn by the thorns for up to as much as it blocks.",
+   "img": "img/items/thornwall.png",
+   "sprite": 536,
+   "stats": {
+    "kg": 2.5,
+    "min": 3,
+    "max": 10,
+    "lvlMin": 1,
+    "lvlMax": 2,
+    "delay": 1.39,
+    "weight": "Heavy"
+   },
+   "family": "shields",
+   "pierce": 0.15,
+   "variants": {
+    "tin": "img/metals/thornwall_tin.png",
+    "copper": "img/metals/thornwall_copper.png",
+    "bronze": "img/metals/thornwall_bronze.png",
+    "iron": "img/metals/thornwall_iron.png",
+    "steel": "img/metals/thornwall_steel.png",
+    "titanium": "img/metals/thornwall_titanium.png",
+    "tungsten": "img/metals/thornwall_tungsten.png",
+    "obsidian": "img/metals/thornwall_obsidian.png"
+   }
+  },
+  {
+   "id": "thunderknuckles",
+   "cls": "ThunderKnuckles",
+   "name": "thunder knuckles",
+   "cat": "melee",
+   "desc": "A pair of studded knuckles crackling with stored lightning. They hit quickly and lightly, and every 3rd hit in a row on the same enemy shocks it stiff for a turn.",
+   "img": "img/items/thunderknuckles.png",
+   "sprite": 535,
+   "stats": {
+    "kg": 0.6,
+    "min": 1,
+    "max": 5,
+    "lvlMin": 1,
+    "lvlMax": 1,
+    "delay": 0.73,
+    "weight": "Light"
+   },
+   "family": "fist",
+   "pierce": 0.05,
+   "variants": {
+    "tin": "img/metals/thunderknuckles_tin.png",
+    "copper": "img/metals/thunderknuckles_copper.png",
+    "bronze": "img/metals/thunderknuckles_bronze.png",
+    "iron": "img/metals/thunderknuckles_iron.png",
+    "steel": "img/metals/thunderknuckles_steel.png",
+    "titanium": "img/metals/thunderknuckles_titanium.png",
+    "tungsten": "img/metals/thunderknuckles_tungsten.png",
+    "obsidian": "img/metals/thunderknuckles_obsidian.png"
+   }
+  },
+  {
    "id": "tigerclaws",
    "cls": "TigerClaws",
    "name": "tiger claws",
@@ -2836,6 +3076,36 @@
     "titanium": "img/metals/warscythe_titanium.png",
     "tungsten": "img/metals/warscythe_tungsten.png",
     "obsidian": "img/metals/warscythe_obsidian.png"
+   }
+  },
+  {
+   "id": "wardhook",
+   "cls": "Wardhook",
+   "name": "wardhook",
+   "cat": "melee",
+   "desc": "A long polearm ending in a curved hook. It reaches 2 tiles and hits softer than a spear, but an enemy struck at reach is dragged a tile closer, and one struck up close is shoved 2 tiles back.",
+   "img": "img/items/wardhook.png",
+   "sprite": 533,
+   "stats": {
+    "kg": 1.8,
+    "min": 3,
+    "max": 10,
+    "lvlMin": 1,
+    "lvlMax": 2,
+    "delay": 1.2,
+    "weight": "Medium"
+   },
+   "family": "polearms",
+   "pierce": 0.35,
+   "variants": {
+    "tin": "img/metals/wardhook_tin.png",
+    "copper": "img/metals/wardhook_copper.png",
+    "bronze": "img/metals/wardhook_bronze.png",
+    "iron": "img/metals/wardhook_iron.png",
+    "steel": "img/metals/wardhook_steel.png",
+    "titanium": "img/metals/wardhook_titanium.png",
+    "tungsten": "img/metals/wardhook_tungsten.png",
+    "obsidian": "img/metals/wardhook_obsidian.png"
    }
   },
   {
@@ -3592,6 +3862,33 @@
    "sprite": 416
   },
   {
+   "id": "ashenwrap",
+   "cls": "AshenWrap",
+   "name": "ashen wrap",
+   "cat": "armor",
+   "desc": "Soot-black wrappings that smell faintly of smoke. They block a little less than a cloth robe, but fire, toxic gas and corrosive gas can't hurt you while you wear them, and standing in any of them mends a little of your health every turn.",
+   "img": "img/items/ashenwrap.png",
+   "sprite": 539,
+   "variants": {
+    "tin": "img/metals/ashenwrap_tin.png",
+    "copper": "img/metals/ashenwrap_copper.png",
+    "bronze": "img/metals/ashenwrap_bronze.png",
+    "iron": "img/metals/ashenwrap_iron.png",
+    "steel": "img/metals/ashenwrap_steel.png",
+    "titanium": "img/metals/ashenwrap_titanium.png",
+    "tungsten": "img/metals/ashenwrap_tungsten.png",
+    "obsidian": "img/metals/ashenwrap_obsidian.png",
+    "linen": "img/metals/ashenwrap_linen.png",
+    "wool": "img/metals/ashenwrap_wool.png",
+    "silk": "img/metals/ashenwrap_silk.png",
+    "spider_silk": "img/metals/ashenwrap_spider_silk.png",
+    "hide": "img/metals/ashenwrap_hide.png",
+    "boiled_leather": "img/metals/ashenwrap_boiled_leather.png",
+    "wyvern_hide": "img/metals/ashenwrap_wyvern_hide.png",
+    "dragonhide": "img/metals/ashenwrap_dragonhide.png"
+   }
+  },
+  {
    "id": "brigandine",
    "cls": "Brigandine",
    "name": "brigandine",
@@ -3615,6 +3912,33 @@
     "baseBlock": 6,
     "levelBlock": 2,
     "penalty": 0.125
+   }
+  },
+  {
+   "id": "chainward",
+   "cls": "Chainward",
+   "name": "chainward",
+   "cat": "armor",
+   "desc": "Slick, oiled mail rings that nothing can get a grip on. It blocks a little less than plain mail, but you can't be rooted, caught in webs, or grabbed and pulled by chains.",
+   "img": "img/items/chainward.png",
+   "sprite": 541,
+   "variants": {
+    "tin": "img/metals/chainward_tin.png",
+    "copper": "img/metals/chainward_copper.png",
+    "bronze": "img/metals/chainward_bronze.png",
+    "iron": "img/metals/chainward_iron.png",
+    "steel": "img/metals/chainward_steel.png",
+    "titanium": "img/metals/chainward_titanium.png",
+    "tungsten": "img/metals/chainward_tungsten.png",
+    "obsidian": "img/metals/chainward_obsidian.png",
+    "linen": "img/metals/chainward_linen.png",
+    "wool": "img/metals/chainward_wool.png",
+    "silk": "img/metals/chainward_silk.png",
+    "spider_silk": "img/metals/chainward_spider_silk.png",
+    "hide": "img/metals/chainward_hide.png",
+    "boiled_leather": "img/metals/chainward_boiled_leather.png",
+    "wyvern_hide": "img/metals/chainward_wyvern_hide.png",
+    "dragonhide": "img/metals/chainward_dragonhide.png"
    }
   },
   {
@@ -3713,6 +4037,33 @@
     "baseBlock": 4,
     "levelBlock": 1,
     "penalty": 0
+   }
+  },
+  {
+   "id": "gravewroughtplate",
+   "cls": "GravewroughtPlate",
+   "name": "gravewrought plate",
+   "cat": "armor",
+   "desc": "Plate armor forged from grave iron, cold to the touch. It blocks a little less than plain plate, but every 3rd enemy that dies while you wear it rises as a skeleton that fights for you for 10 turns.",
+   "img": "img/items/gravewroughtplate.png",
+   "sprite": 542,
+   "variants": {
+    "tin": "img/metals/gravewroughtplate_tin.png",
+    "copper": "img/metals/gravewroughtplate_copper.png",
+    "bronze": "img/metals/gravewroughtplate_bronze.png",
+    "iron": "img/metals/gravewroughtplate_iron.png",
+    "steel": "img/metals/gravewroughtplate_steel.png",
+    "titanium": "img/metals/gravewroughtplate_titanium.png",
+    "tungsten": "img/metals/gravewroughtplate_tungsten.png",
+    "obsidian": "img/metals/gravewroughtplate_obsidian.png",
+    "linen": "img/metals/gravewroughtplate_linen.png",
+    "wool": "img/metals/gravewroughtplate_wool.png",
+    "silk": "img/metals/gravewroughtplate_silk.png",
+    "spider_silk": "img/metals/gravewroughtplate_spider_silk.png",
+    "hide": "img/metals/gravewroughtplate_hide.png",
+    "boiled_leather": "img/metals/gravewroughtplate_boiled_leather.png",
+    "wyvern_hide": "img/metals/gravewroughtplate_wyvern_hide.png",
+    "dragonhide": "img/metals/gravewroughtplate_dragonhide.png"
    }
   },
   {
@@ -3930,6 +4281,33 @@
     "baseBlock": 8,
     "levelBlock": 2,
     "penalty": 0.1875
+   }
+  },
+  {
+   "id": "stalkershide",
+   "cls": "StalkersHide",
+   "name": "stalker's hide",
+   "cat": "armor",
+   "desc": "A mottled hide jerkin cut for creeping. It blocks a little less than plain leather, but every turn no enemy has you in its sight builds up 15% bonus damage on your next attack, up to 60%.",
+   "img": "img/items/stalkershide.png",
+   "sprite": 540,
+   "variants": {
+    "tin": "img/metals/stalkershide_tin.png",
+    "copper": "img/metals/stalkershide_copper.png",
+    "bronze": "img/metals/stalkershide_bronze.png",
+    "iron": "img/metals/stalkershide_iron.png",
+    "steel": "img/metals/stalkershide_steel.png",
+    "titanium": "img/metals/stalkershide_titanium.png",
+    "tungsten": "img/metals/stalkershide_tungsten.png",
+    "obsidian": "img/metals/stalkershide_obsidian.png",
+    "linen": "img/metals/stalkershide_linen.png",
+    "wool": "img/metals/stalkershide_wool.png",
+    "silk": "img/metals/stalkershide_silk.png",
+    "spider_silk": "img/metals/stalkershide_spider_silk.png",
+    "hide": "img/metals/stalkershide_hide.png",
+    "boiled_leather": "img/metals/stalkershide_boiled_leather.png",
+    "wyvern_hide": "img/metals/stalkershide_wyvern_hide.png",
+    "dragonhide": "img/metals/stalkershide_dragonhide.png"
    }
   },
   {
@@ -4565,7 +4943,7 @@
    "cls": "CursedReliquary",
    "name": "cursed reliquary",
    "cat": "artifacts",
-   "desc": "A small bone-and-iron casket that hungers for curses. The Occultist uses it to draw the curse out of cursed gear, which leaves the item clean and fills the reliquary with dark charge.\n\nThe reliquary remembers every kind of curse it eats. Weapon curses become spells that spend charge, and armor curses become wards that are always on and grow stronger the more charge it holds. Eating the same curse again ranks it up, to rank 3.",
+   "desc": "A small bone-and-iron casket that hungers for curses. The Occultist uses it to draw the curse out of cursed gear, leaving the item clean and filling the reliquary with dark charge.\n\nEvery kind of curse it eats is remembered: _weapon curses become spells_ that spend charge, _armor curses become wards_ that are always on. Eating a curse again ranks it up, to rank 3.\n\nIts charge also slowly _mends the gear you wear_, and every curse eaten mends it by 30%.",
    "img": "img/items/cursedreliquary.png",
    "sprite": 265
   },
@@ -4682,7 +5060,7 @@
    "cls": "MaterialItem",
    "name": "ingot",
    "cat": "materials",
-   "desc": "A bar of metal, ready for the anvil. Use it to reforge, enhance or repair gear made of metal.\n\nUmbralite is the rarest metal in the dungeon, pulsing with a faint purple light. It can be _melded_ straight into any weapon, armor, wand, ring or other upgradable item, anywhere: each ingot adds a purple _+1 umbralite level_, up to +5. Umbralite levels are a little stronger than normal upgrades, and they carry over when gear is reforged, but melting the item does not give them back.\n\nGathered in quantity, it can also be forged into weapons and armor of unmatched quality.",
+   "desc": "A bar of metal, ready for the anvil. Use it to reforge, enhance or repair gear made of metal.\n\nUmbralite is the rarest metal in the dungeon, pulsing with a faint purple light. It can be _melded_ into gear anywhere for a purple _umbralite level_, and works even better into magic items at an _anvil_. Gathered in quantity, it can be forged into gear of unmatched quality.\n\nThe full rules are in the Adventurer's Guide (Umbralite).",
    "img": "img/items/ingot.png",
    "variants": {
     "tin": "img/metals/ingot_tin.png",
@@ -4700,7 +5078,7 @@
    "cls": "MaterialItem",
    "name": "ore",
    "cat": "materials",
-   "desc": "A lump of raw metal ore. Smelt it at a furnace to get an ingot.",
+   "desc": "A lump of raw metal ore, dug out of a Caves wall. Smelt it at a furnace: two lumps make an ingot, and umbralite ore makes one on its own.",
    "img": "img/items/ore.png",
    "variants": {
     "tin": "img/metals/ore_tin.png",
@@ -6507,8 +6885,8 @@
    "region": "other",
    "img": "img/mobs/armoredstatue.png",
    "imgSize": [
-    22,
-    64
+    23,
+    72
    ],
    "where": "Guards armor vaults"
   },
@@ -6836,8 +7214,8 @@
    "region": "other",
    "img": "img/mobs/statue.png",
    "imgSize": [
-    22,
-    64
+    23,
+    63
    ],
    "where": "Guards weapon vaults"
   },
@@ -6863,8 +7241,8 @@
    "region": "other",
    "img": "img/mobs/guardiantrap-guardian.png",
    "imgSize": [
-    22,
-    64
+    23,
+    63
    ]
   },
   {
@@ -7080,8 +7458,8 @@
    "region": "allies",
    "img": "img/mobs/mirrorimage.png",
    "imgSize": [
-    22,
-    64
+    23,
+    63
    ]
   },
   {
@@ -7104,8 +7482,8 @@
    "region": "allies",
    "img": "img/mobs/prismaticimage.png",
    "imgSize": [
-    22,
-    64
+    23,
+    63
    ]
   },
   {
@@ -7315,7 +7693,7 @@
    "cls": "Furnace",
    "name": "furnace",
    "kind": "npc",
-   "desc": "A squat stone furnace burning hot enough to melt metal. It can melt down unwanted weapons and armor into raw materials, and smelt ore into ingots.",
+   "desc": "A squat stone furnace burning hot enough to melt metal. It can melt down unwanted weapons and armor into raw materials, and smelt ore into ingots: two lumps of ore make an ingot, and umbralite ore makes one on its own.",
    "hp": null,
    "damage": null,
    "accuracy": null,
@@ -7616,7 +7994,7 @@
    "kind": "passive",
    "cooldowns": [],
    "name": "Hold the Line",
-   "desc": "Enemies that step next to you take a free hit for 40 / 60 / 80% damage.",
+   "desc": "While you stand your ground (no step last turn), an enemy that steps into your reach takes a free hit for 40 / 60 / 80% damage, at most once every 5 turns per enemy. Peaceful elites are left alone.",
    "img": "img/skills/hold_the_line.png"
   },
   {
@@ -7636,7 +8014,7 @@
     85
    ],
    "name": "Reaping Storm",
-   "desc": "For 5 turns, every enemy that comes within your reach is hit automatically for 100% damage.",
+   "desc": "For 5 turns, every enemy that comes within your reach is hit automatically for 100% damage. Peaceful elites are left alone.",
    "img": "img/skills/reaping_storm.png"
   },
   {
@@ -8017,6 +8395,158 @@
    "name": "Rimed Script",
    "desc": "Tome passive. Your tome spells have a _10% / 20% / 30%_ chance to chill their target for 4 turns.",
    "img": "img/skills/rimed_script.png"
+  },
+  {
+   "id": "spellweave",
+   "family": "cloth",
+   "kind": "ultimate",
+   "cooldowns": [
+    90
+   ],
+   "name": "Spellweave",
+   "desc": "For 8 turns magic can't touch you: magic damage and magical debuffs are soaked up. When it ends, everything soaked up (plus 5) bursts out at every enemy within 2 tiles. Needs cloth armor worn.",
+   "img": "img/skills/spellweave.png"
+  },
+  {
+   "id": "shadowskin",
+   "family": "leather",
+   "kind": "ultimate",
+   "cooldowns": [
+    80
+   ],
+   "name": "Shadowskin",
+   "desc": "Vanish on the spot: you shake off every debuff and are invisible for 5 turns, so your first attack out of it is a surprise attack. Needs leather armor worn.",
+   "img": "img/skills/shadowskin.png"
+  },
+  {
+   "id": "ironweave",
+   "family": "mail",
+   "kind": "ultimate",
+   "cooldowns": [
+    90
+   ],
+   "name": "Ironweave",
+   "desc": "For 10 turns no enemy ignores any of your armor, bosses included, and every blow that reaches you heals you for a quarter of what your armor blocked. Needs mail armor worn.",
+   "img": "img/skills/ironweave.png"
+  },
+  {
+   "id": "juggernaut",
+   "family": "plate",
+   "kind": "ultimate",
+   "cooldowns": [
+    100
+   ],
+   "name": "Juggernaut",
+   "desc": "For 6 turns nothing stops you: you can't be stunned, slowed, crippled, rooted, dazed or knocked back, your armor's weight costs you no evasion, and your melee hits shove enemies back a tile and daze them. Needs plate armor worn.",
+   "img": "img/skills/juggernaut.png"
+  },
+  {
+   "id": "spellguard",
+   "family": "cloth",
+   "kind": "passive",
+   "cooldowns": [],
+   "name": "Spellguard",
+   "desc": "10 / 20 / 30% chance to shrug off a magical debuff entirely. Works while wearing cloth armor.",
+   "img": "img/skills/spellguard.png"
+  },
+  {
+   "id": "mana_ward",
+   "family": "cloth",
+   "kind": "passive",
+   "cooldowns": [],
+   "name": "Mana Ward",
+   "desc": "Taking magic damage raises a 2 / 4 / 6 point shield, at most once every 10 turns. Works while wearing cloth armor.",
+   "img": "img/skills/mana_ward.png"
+  },
+  {
+   "id": "soft_step",
+   "family": "cloth",
+   "kind": "passive",
+   "cooldowns": [],
+   "name": "Soft Step",
+   "desc": "+0.5 / 1 / 1.5 stealth: sleeping enemies wake less often as you pass. Works while wearing cloth armor.",
+   "img": "img/skills/soft_step.png"
+  },
+  {
+   "id": "ambusher",
+   "family": "leather",
+   "kind": "passive",
+   "cooldowns": [],
+   "name": "Ambusher",
+   "desc": "Surprise attacks deal +10 / 20 / 30% damage. Works while wearing leather armor.",
+   "img": "img/skills/ambusher.png"
+  },
+  {
+   "id": "light_feet",
+   "family": "leather",
+   "kind": "passive",
+   "cooldowns": [],
+   "name": "Light Feet",
+   "desc": "+5 / 10 / 15% evasion for a moment after each step. Works while wearing leather armor.",
+   "img": "img/skills/light_feet.png"
+  },
+  {
+   "id": "supple_hide",
+   "family": "leather",
+   "kind": "passive",
+   "cooldowns": [],
+   "name": "Supple Hide",
+   "desc": "Your leather armor wears out 15 / 30 / 45% slower.",
+   "img": "img/skills/supple_hide.png"
+  },
+  {
+   "id": "linked_rings",
+   "family": "mail",
+   "kind": "passive",
+   "cooldowns": [],
+   "name": "Linked Rings",
+   "desc": "+1 / 2 / 3 block, multiplied by your armor's material like its own block. Works while wearing mail armor.",
+   "img": "img/skills/linked_rings.png"
+  },
+  {
+   "id": "brace",
+   "family": "mail",
+   "kind": "passive",
+   "cooldowns": [],
+   "name": "Brace",
+   "desc": "After a blow lands on you, the next one within 2 turns deals 10 / 20 / 30% less. Works while wearing mail armor.",
+   "img": "img/skills/brace.png"
+  },
+  {
+   "id": "riveted",
+   "family": "mail",
+   "kind": "passive",
+   "cooldowns": [],
+   "name": "Riveted",
+   "desc": "Each hit your mail blocks gives back 20 / 40 / 60% of the wear it caused.",
+   "img": "img/skills/riveted.png"
+  },
+  {
+   "id": "unyielding",
+   "family": "plate",
+   "kind": "passive",
+   "cooldowns": [],
+   "name": "Unyielding",
+   "desc": "5 / 10 / 15% less damage from bosses, and from everything else in a sealed boss fight. Works while wearing plate armor.",
+   "img": "img/skills/unyielding.png"
+  },
+  {
+   "id": "iron_will",
+   "family": "plate",
+   "kind": "passive",
+   "cooldowns": [],
+   "name": "Iron Will",
+   "desc": "Stuns, slows, cripples and roots on you last 20 / 40 / 60% shorter. Works while wearing plate armor.",
+   "img": "img/skills/iron_will.png"
+  },
+  {
+   "id": "crushing_charge",
+   "family": "plate",
+   "kind": "passive",
+   "cooldowns": [],
+   "name": "Crushing Charge",
+   "desc": "Your first hit right after moving deals +10 / 20 / 30% damage. Works while wearing plate armor.",
+   "img": "img/skills/crushing_charge.png"
   }
  ],
  "families": [
@@ -8072,7 +8602,7 @@
   },
   {
    "id": "wands",
-   "name": "wands",
+   "name": "magic",
    "pierce": 0
   }
  ],
@@ -8081,14 +8611,14 @@
    "id": "tin",
    "kind": "metal",
    "power": 1.05,
-   "hits": 150,
+   "hits": 220,
    "magicResist": 0.0,
    "minDepth": 1,
    "maxDepth": 4,
    "name": "tin",
    "damageMult": 1.0,
    "armorMult": 1.0,
-   "wearPerUse": 0.667
+   "wearPerUse": 0.455
   },
   {
    "id": "copper",
@@ -8123,7 +8653,7 @@
    "hits": 400,
    "magicResist": 0.0,
    "minDepth": 7,
-   "maxDepth": 12,
+   "maxDepth": 13,
    "name": "iron",
    "damageMult": 2.5,
    "armorMult": 2.5,
@@ -8136,7 +8666,7 @@
    "hits": 500,
    "magicResist": 0.0,
    "minDepth": 10,
-   "maxDepth": 15,
+   "maxDepth": 17,
    "name": "steel",
    "damageMult": 2.8,
    "armorMult": 2.8,
@@ -8148,7 +8678,7 @@
    "power": 4.2,
    "hits": 600,
    "magicResist": 0.0,
-   "minDepth": 16,
+   "minDepth": 14,
    "maxDepth": 21,
    "name": "titanium",
    "damageMult": 3.0,
@@ -8161,7 +8691,7 @@
    "power": 5.25,
    "hits": 800,
    "magicResist": 0.0,
-   "minDepth": 19,
+   "minDepth": 18,
    "maxDepth": 26,
    "name": "tungsten",
    "damageMult": 3.3,
@@ -8372,13 +8902,13 @@
    "name": "duelist",
    "desc": "The Duelist starts with a _unique rapier_ and is a master of every weapon: she trains _proficiency in every weapon family 25% faster_, unlocking weapon skills sooner than anyone else.\n\nThe Duelist also starts with _two throwing spikes_, cloth armor, a waterskin, and a velvet pouch.",
    "short": "The Duelist is a weapons master who can use her weapon to trigger a _special weapon ability._ This special ability is _different for every weapon._",
-   "unlock": "To unlock the Duelist _equip a medium or heavy weapon._",
+   "unlock": "To unlock the Duelist _reach proficiency level 6 with any weapon type._",
    "img": "img/heroes/duelist.png",
    "subclasses": [
     {
      "id": "champion",
-     "name": "champion",
-     "desc": "The Champion is a master of melee weapons who can equip a secondary weapon in addition to her primary one. Her regular attacks use her primary weapon, but she can swap her primary weapon instantly and use either weapon's ability.\n\nShe also gains 2 more max weapon ability charges and +50% weapon ability recharge speed."
+     "name": "weaponmaster",
+     "desc": "The Weaponmaster is a master of melee weapons who can equip a secondary weapon in addition to her primary one. Her regular attacks use her primary weapon, but she can swap her primary weapon instantly and use either weapon's ability.\n\nShe also gains 2 more max weapon ability charges and +50% weapon ability recharge speed."
     },
     {
      "id": "monk",
@@ -8410,7 +8940,7 @@
   {
    "id": "occultist",
    "name": "occultist",
-   "desc": "The Occultist starts with a _unique cursed reliquary_. Every so often he can _devour the curse on an item_, leaving the item clean and filling the reliquary with charge.\n\nEach kind of curse the reliquary eats is remembered. _Weapon curses become spells_ that spend charge, and _armor curses become wards_ that are always on and hit harder the more charge is stored. Eating the same curse again ranks it up.\n\nThe Occultist _feels whether gear is cursed_ the moment he picks it up. He starts with _a cursed +1 dagger_ and _cursed cloth armor_ (his first two meals, which he can eat back to back), a waterskin, and a velvet pouch. Curses are drawn to him: gear he finds is _cursed more often_.",
+   "desc": "The Occultist starts with a _unique cursed reliquary_. Every so often he can _devour the curse on an item_, leaving it clean and filling the reliquary with charge. _Weapon curses become spells_ and _armor curses become wards_.\n\nHe _senses curses_ on pickup, and gear he finds is _cursed more often_. He starts with a _cursed +2 dagger_ and _cursed cloth armor_ (his first two meals), a waterskin, and a velvet pouch.",
    "short": "The Occultist is a curse eater. He _devours the curses on cursed gear_ with his unique _cursed reliquary_, which remembers every kind of curse it eats and turns it into a spell or a ward.",
    "unlock": "To unlock the Occultist _let a curse bind itself to you_ by equipping a cursed item.",
    "img": "img/heroes/occultist.png",
