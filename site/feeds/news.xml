@@ -5,6 +5,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Echoes of Yendor</title>
   <entry>
+    <title>Goo's New Arena</title>
+    <published>2026-11-26</published>
+    <link href="https://echoesofyendor.wiki/"/>
+    <category term="EOY_ICON: ICON: PREFS"/>
+    <summary>Goo's arena is larger, with pillars to hide behind when it pumps up for a big attack. The Rat King stays put when you wake him, sleeping and alerted enemies show sharper icons, the alchemy pot sits on the alchemy room's own floor, and landscape screens got a round of layout fixes.</summary>
+  </entry>
+  <entry>
+    <title>A Friendlier Tutorial</title>
+    <published>2026-11-23</published>
+    <link href="https://echoesofyendor.wiki/"/>
+    <category term="EOY_ICON: ITEM: 55"/>
+    <summary>The tutorial now explains turns and how fighting works, with shorter messages and new lessons on food, status effects, resting and weapon skills. Keys shimmer on the floor so they are easier to spot, and a Skip button takes you straight to floor 1.</summary>
+  </entry>
+  <entry>
     <title>Whispers in the Sewers</title>
     <published>2026-11-19</published>
     <link href="https://echoesofyendor.wiki/"/>

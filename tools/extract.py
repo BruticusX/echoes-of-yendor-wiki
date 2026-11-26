@@ -13,6 +13,9 @@ for d in ["items", "mobs", "skills", "ui", "metals"]:
     os.makedirs(os.path.join(IMG, d), exist_ok=True)
 os.makedirs(DATA, exist_ok=True)
 
+# item classes left out of the wiki: drops of the Champion's Descent, which isn't out yet
+HIDDEN_ITEMS = {"DwarfKingsRegalia", "TenguManual"}
+
 def read(p):
     with open(p, encoding="utf-8") as f:
         return f.read()
@@ -295,6 +298,9 @@ for root, _, files in os.walk(item_root):
                     vs[mt["id"]] = fp
             it["variants"] = vs
         if (name, cat) in seen_names:
+            continue
+        # drops that only exist in a mode not out yet (the Champion's Descent) stay off the wiki
+        if it.get("cls") in HIDDEN_ITEMS:
             continue
         seen_names.add((name, cat))
         items.append(it)
