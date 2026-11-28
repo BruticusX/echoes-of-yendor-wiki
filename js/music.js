@@ -9,6 +9,7 @@
   function setPref(on) { try { localStorage.setItem(KEY, on ? "on" : "off"); } catch (e) {} }
 
   var AC = window.AudioContext || window.webkitAudioContext;
+  var TRACK = 114.5, MP3_DELAY = 0.023; // menu_theme length and its MP3 encoder delay (seconds)
   var ctx = null, gain = null, src = null, buffer = null, loading = null, playing = false;
 
   // the button
@@ -53,7 +54,11 @@
     playing = true; render();
     load().then(function (b) {
       if (!playing || src) return;
-      src = ctx.createBufferSource(); src.buffer = b; src.loop = true; src.connect(gain); src.start();
+      src = ctx.createBufferSource(); src.buffer = b; src.loop = true;
+      // the track is exactly 114.5 s; a browser that ignores the MP3's gapless info adds the
+      // encoder delay at the start, so loop only the music itself
+      if (b.duration > TRACK + 0.005) { src.loopStart = MP3_DELAY; src.loopEnd = MP3_DELAY + TRACK; }
+      src.connect(gain); src.start(0, src.loopStart || 0);
       var t = ctx.currentTime;
       gain.gain.cancelScheduledValues(t); gain.gain.setValueAtTime(gain.gain.value, t);
       gain.gain.linearRampToValueAtTime(VOLUME, t + 1.5); // fade in
