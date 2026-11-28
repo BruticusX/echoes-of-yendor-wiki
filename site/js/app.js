@@ -434,7 +434,8 @@
         h += "<p>Echoes of Yendor is a modification of Shattered Pixel Dungeon v4.0.2 by Evan Debenham, itself based on Pixel Dungeon by Watabou. Below: what's planned next, the update history, and everything Echoes changes.</p>";
         h += "<h2>Coming soon</h2><p>What's planned next. Plans can change as the game grows.</p><ul>" +
           "<li><span class=\"hl\">Next update:</span> polish and fixes based on your feedback. Reviews and reports help decide what comes first.</li>" +
-          "<li><span class=\"hl\">Later:</span> a new challenge. Heroes who conquer the dungeon and claim the Amulet will have something new to face. More details closer to its release.</li></ul>" +
+          "<li><span class=\"hl\">Later:</span> a new challenge. Heroes who conquer the dungeon and claim the Amulet will have something new to face. More details closer to its release.</li>" +
+          "<li><span class=\"hl\">Later:</span> a new hero to unlock, earned by a feat in the dungeon. More details closer to its release.</li></ul>" +
           "<p>Ideas or bugs? Leave a review on Google Play.</p>";
         h += "<h2>Update history</h2><ul>" +
           "<li><span class=\"hl\">Nov 26:</span> Goo's arena is larger, with four pillars to hide behind. The Rat King stays put when woken and offers his challenge. Sharper enemy status icons, a Restore Purchases button and neater side buttons. Windows fit the screen in landscape.</li>" +
