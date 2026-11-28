@@ -126,7 +126,7 @@
      ["#/mechanics/metals", itemImg("ingot"), "Metals", "From tin to rare umbralite"],
      ["#/mechanics/proficiency", itemImg("sword"), "Proficiency", "Train weapon families and unlock skills"],
      ["#/mechanics/forging", "img/mobs/anvil.png", "Furnace & Anvil", "Melt, reforge, enhance and repair"],
-     ["#/mechanics/changes", itemImg("amulet"), "What's New", "Everything Echoes changes"]
+     ["#/mechanics/changes", itemImg("amulet"), "What's New", "Coming soon, updates and all changes"]
     ].forEach(function (c) {
       h += '<a class="callout" href="' + c[0] + '">' + img(c[1]) + "<div><b>" + c[2] + "</b><small>" + c[3] + "</small></div></a>";
     });
@@ -431,7 +431,19 @@
           "<li>Give <span class=\"hl\">double experience</span> and drop ingots.</li></ul><p>Bosses, mini-bosses and mimics are never elite.</p>";
         break;
       case "changes":
-        h += "<p>Echoes of Yendor is a modification of Shattered Pixel Dungeon v4.0.2 by Evan Debenham, itself based on Pixel Dungeon by Watabou. Here's what changes:</p>";
+        h += "<p>Echoes of Yendor is a modification of Shattered Pixel Dungeon v4.0.2 by Evan Debenham, itself based on Pixel Dungeon by Watabou. Below: what's planned next, the update history, and everything Echoes changes.</p>";
+        h += "<h2>Coming soon</h2><p>What's planned next. Plans can change as the game grows.</p><ul>" +
+          "<li><span class=\"hl\">Next update:</span> polish and fixes based on your feedback. Reviews and reports help decide what comes first.</li>" +
+          "<li><span class=\"hl\">Later:</span> a new challenge. Heroes who conquer the dungeon and claim the Amulet will have something new to face. More details closer to its release.</li></ul>" +
+          "<p>Ideas or bugs? Leave a review on Google Play.</p>";
+        h += "<h2>Update history</h2><ul>" +
+          "<li><span class=\"hl\">Nov 26:</span> Goo's arena is larger, with four pillars to hide behind. The Rat King stays put when woken and offers his challenge. Sharper enemy status icons, a Restore Purchases button and neater side buttons. Windows fit the screen in landscape.</li>" +
+          "<li><span class=\"hl\">Nov 23:</span> a friendlier tutorial, and fixes.</li>" +
+          "<li><span class=\"hl\">Nov 21:</span> sharper graphics and new introductions for each region.</li>" +
+          "<li><span class=\"hl\">Nov 20:</span> ore in the Caves, new rankings and redesigned settings.</li>" +
+          "<li><span class=\"hl\">Nov 19:</span> Whispers in the Sewers, the Climb and new music.</li>" +
+          "<li><span class=\"hl\">Nov 18:</span> unique gear, shields and gloves, and balance changes.</li></ul>";
+        h += "<h2>Everything Echoes changes</h2>";
         h += "<h2>Gear &amp; combat</h2><ul><li>No strength requirements. Gear is made of <a href=\"#/mechanics/metals\">metals</a> up to rare umbralite, and every metal works with every weapon type.</li><li>All gear has <a href=\"#/mechanics/durability\">durability</a>.</li><li>Melt gear at the <a href=\"#/mechanics/forging\">furnace</a>, repair and enhance at the anvil. Scrolls of Upgrade are gone; Potions of Strength give +10 max HP.</li><li><a href=\"#/mechanics/proficiency\">Weapon proficiency</a> and <a href=\"#/mechanics/skills\">weapon skills</a>, with glancing blows.</li><li>Shields in an off-hand slot; two-handed weapons.</li><li>Thrown weapons use metals and wear out.</li><li>New weapon and armor types, each with their own perks.</li></ul>";
         h += "<h2>Heroes</h2><ul><li>Reworked talents for every hero, with a new fourth tier.</li><li>The Mage uses a magic tome of spells with cooldowns, deciphered as he grows stronger.</li><li>The Duelist's talents are built around weapon skills.</li><li>Cleric prayers unlock as he levels.</li><li>A new hero, the Occultist: a curse eater who removes curses from items to power his Cursed Reliquary.</li></ul>";
         h += "<h2>Items</h2><ul><li>New scrolls: <a href=\"#/item/scrollofmending\">Mending</a>, <a href=\"#/item/scrolloffocus\">Focus</a> and <a href=\"#/item/scrollofsmelting\">Smelting</a>.</li><li>New enchantments with painted elemental effects.</li><li>Every weapon family has a unique weapon with its own perk, such as <a href=\"#/item/mercy\">Mercy</a>, and there are unique armors too.</li><li>Chests show their contents so you choose what to take.</li></ul>";
