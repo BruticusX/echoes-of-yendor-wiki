@@ -59,6 +59,16 @@
       : '<span class="btn play-btn soon' + (big ? " big" : "") + '" aria-disabled="true" title="Echoes of Yendor isn\'t on Google Play yet">' + inner + "</span>";
   }
 
+  // ---------- browser demo button (settings in js/config.js) ----------
+  var DEMO_ICON = '<svg class="play-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l9-9" stroke="#3a2408" stroke-width="4" stroke-linecap="round"/><path d="M4.5 19.5l9-9" stroke="#e9b949" stroke-width="2.2" stroke-linecap="round"/><path d="M12 6.5l5.5-3 3 3-3 5.5z" fill="#e9b949" stroke="#3a2408" stroke-width="1"/><path d="M3 15.5l5.5 5.5" stroke="#3a2408" stroke-width="2.4" stroke-linecap="round"/><path d="M13.6 6.9l3.6-2" stroke="#fff2b0" stroke-width="1" opacity=".7"/></svg>';
+  function demoUrl() { var c = (window.EOY_CONFIG && window.EOY_CONFIG.demo) || {}; return c.url || ""; }
+  function demoButton(big) {
+    var u = demoUrl();
+    if (!u) return "";
+    return '<a class="btn on play-btn demo-btn' + (big ? " big" : "") + '" href="' + esc(u) + '" title="Play the first floor of Echoes of Yendor in your browser">' +
+      DEMO_ICON + '<span class="play-txt"><small>Free in your browser</small><b>Play the Demo</b></span></a>';
+  }
+
   // ---------- Instagram button (settings in js/config.js) ----------
   var IG_ICON = '<svg class="play-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="#e9b949" stroke="#3a2408" stroke-width="1"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#3a2408" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.3" fill="#3a2408"/><path d="M6 6.5c1.5-2 4-2.4 6-2.2" stroke="#fff2b0" stroke-width="1.4" fill="none" opacity=".6" stroke-linecap="round"/></svg>';
   function igButton(big) {
@@ -87,6 +97,7 @@
     var h = "<h4>Wiki</h4>";
     h += '<a href="#/">' + img("img/ui/eoy_icon.png") + "Home</a>";
     h += '<a href="#/heroes">' + img("img/heroes/warrior.png") + "Heroes</a>";
+    if (demoUrl()) h += '<a href="#/demo">' + img(itemImg("shortsword")) + "Play the Demo</a>";
     h += "<h4>Items</h4>";
     CAT_ORDER.forEach(function (c) {
       var first = D.items.filter(function (i) { return i.cat === c && i.img; })[0];
@@ -114,7 +125,7 @@
     var n = D.items.length, m = D.mobs.filter(function (x) { return x.kind !== "npc" && x.kind !== "ally"; }).length;
     var h = '<div class="hero-banner"><div class="logo-anim" id="logoAnim">' + img("img/ui/title_logo.png", "logo-img", "Echoes of Yendor") +
       '<canvas class="flame left"></canvas><canvas class="flame right"></canvas>' + img("img/ui/title_logo_glow.png", "logo-glow") + "</div></div>";
-    h += '<div class="play-row">' + playButton(true) + igButton(true) + ttButton(true) + "</div>";
+    h += '<div class="play-row">' + demoButton(true) + playButton(true) + igButton(true) + ttButton(true) + "</div>";
     h += "<h1>Welcome to the Echoes of Yendor Wiki</h1>";
     h += "<p><span class=\"hl\">Echoes of Yendor</span> is a roguelike dungeon crawler built on Shattered Pixel Dungeon. Descend through five regions of the dungeon, forge your gear from the metals you find, master your weapons and claim the <a href=\"#/item/amulet\">Amulet of Yendor</a>.</p>";
     h += "<p>This wiki covers every hero, item, enemy and system in the game. Stats are pulled straight from the game's own data, so they match what you'll see when you play.</p>";
@@ -347,6 +358,27 @@
     return win(h + '<div class="clear"></div>');
   }
 
+  // ---------- browser demo page ----------
+  function pageDemo() {
+    var h = crumbs([["Home", "#/"], ["Play the Demo"]]) + "<h1>Play the Demo</h1>";
+    h += "<p>Try the first floor of <span class=\"hl\">Echoes of Yendor</span> right in your browser, free and with nothing to install. " +
+      "Pick the <a href=\"#/hero/warrior\">Warrior</a> or the <a href=\"#/hero/mage\">Mage</a>, explore the Sewers, fight your first rats and find your first gear.</p>";
+    h += '<div class="play-row">' + demoButton(true) + "</div>";
+    h += '<div class="demo-shots">' + img("img/demo/demo_heroes.jpg", "demo-shot wide", "Choosing a hero in the demo") +
+      img("img/demo/demo_phone.jpg", "demo-shot tall", "Fighting a rat on floor 1 on a phone") + "</div>";
+    h += "<h2>What's in the demo</h2><ul>" +
+      "<li>Floor 1 of the Sewers, with the Warrior or the Mage</li>" +
+      "<li>Weapon proficiency, durability and the first metals, the same as in the full game</li>" +
+      "<li>Works on phones, tablets and computers: tap or click where you want to go</li></ul>";
+    h += "<h2>Good to know</h2><ul>" +
+      "<li>The first visit downloads about 26 MB, so give it a moment on mobile data. After that it loads faster.</li>" +
+      "<li>Each visit starts a fresh run, so it's quick to try both heroes.</li>" +
+      "<li>Badges and unlocks are left out of the demo. Those belong to the full game.</li></ul>";
+    h += "<p>The full game goes all the way down to the Amulet of Yendor and back up again.</p>";
+    h += '<div class="play-row">' + playButton(true) + "</div>";
+    return win(h);
+  }
+
   // ---------- mechanics ----------
   var THRESH = [5, 12, 22, 38, 60, 90, 130, 190, 280, 400];
   function mech(id) {
@@ -502,6 +534,7 @@
     var p = hash.split("/").filter(Boolean), html, name = "";
     if (!p.length) html = pageHome();
     else if (p[0] === "heroes") { html = pageHeroes(); name = "Heroes"; }
+    else if (p[0] === "demo") { html = pageDemo(); name = "Play the Demo"; }
     else if (p[0] === "hero") { html = pageHero(p[1]); name = title(p[1]); }
     else if (p[0] === "items" && p[1]) { html = pageCat(p[1]); name = D.cats[p[1]]; }
     else if (p[0] === "items") { html = pageItems(); name = "Items"; }
@@ -529,6 +562,7 @@
     D.skills.forEach(function (s) { INDEX.push({ n: s.name, h: "#/mechanics/skills#" + s.family, img: s.img, t: "Skill" }); });
     D.materials.forEach(function (m) { INDEX.push({ n: m.name, h: "#/mechanics/metals", img: null, t: "Material" }); });
     MECH.forEach(function (m) { INDEX.push({ n: m[1], h: "#/mechanics/" + m[0], img: iconFor(m[2]), t: "Mechanic" }); });
+    if (demoUrl()) INDEX.push({ n: "Play the Demo", h: "#/demo", img: itemImg("shortsword"), t: "Demo" });
   }
   function setupSearch() {
     var input = $("#q"), box = $("#results"), sel = -1;
@@ -555,7 +589,9 @@
   $("#menuBtn").addEventListener("click", function () { nav.classList.toggle("open"); });
   fetch("data/game.json?v=12").then(function (r) { return r.json(); }).then(function (data) {
     D = data;
-    var pt = document.getElementById("playTop"); if (pt) pt.innerHTML = playButton(false) + igButton(false) + ttButton(false);
+    //the header has room for two buttons next to the demo one's; Instagram and TikTok are on the home page
+    var pt = document.getElementById("playTop"); if (pt) pt.innerHTML = playButton(false);
+    var dt = document.getElementById("demoTop"); if (dt) dt.innerHTML = demoButton(false);
     D.metalsSorted = D.materials.filter(function (m) { return m.kind === "metal"; }).sort(function (a, b) { return a.damageMult - b.damageMult; });
     buildNav(); buildIndex(); setupSearch(); route();
     window.addEventListener("hashchange", route);
