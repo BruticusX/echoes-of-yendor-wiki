@@ -8,9 +8,10 @@ window.EOY_CONFIG = {
     url: "https://play.google.com/store/apps/details?id=io.github.bruticusx.echoesofyendor"
   },
   // The "Play the demo" button (home page, top bar, side menu and the Demo page).
-  // The demo itself is uploaded straight to the server at /play/ (it isn't part of this repo). Set url to "" to hide it.
+  // The demo's files are uploaded to the download subdomain folder (public_html/dl-files/play/), because site
+  // deploys delete any other folder this repo doesn't track. echoesofyendor.wiki/play/ forwards there. "" hides it.
   demo: {
-    url: "play/"
+    url: "https://dl.echoesofyendor.wiki/play/"
   },
   // The "Follow for updates" button next to the Google Play button. Set url to "" to hide it.
   instagram: {
