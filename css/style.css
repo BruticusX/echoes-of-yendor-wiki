@@ -211,7 +211,17 @@ th.sort::after { content: " \2195"; color: #77776f; }
 #playTop .play-btn b { font-size: 17px; }
 #playTop .play-btn .play-ico { width: 22px; height: 22px; }
 header.top .brand b { white-space: nowrap; }
-/* the three header buttons only fit on wide screens; narrower screens use the ones on the home page */
+/* the demo button keeps its place in the header down to tablet width (the side menu has it on phones) */
+#demoTop { display: inline-flex; flex: none; white-space: nowrap; }
+#demoTop .play-btn { margin-left: 4px; min-width: 168px; gap: 6px; }
+#demoTop .play-btn small { font-size: 11px; letter-spacing: .3px; }
+#demoTop .play-btn b { font-size: 17px; }
+#demoTop .play-btn .play-ico { width: 22px; height: 22px; }
+.demo-shots { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: flex-start; margin: 10px 0 6px; }
+.demo-shot { display: block; height: auto; border: 3px solid #000; box-shadow: 0 0 0 2px #6b6b5a; image-rendering: auto; }
+.demo-shot.wide { width: min(100%, 560px); }
+.demo-shot.tall { width: min(46%, 190px); }
+/* the header has the demo and Google Play buttons on wide screens (Instagram and TikTok are on the home page) */
 @media (max-width: 1259px) { #playTop { display: none; } }
 
 /* ---------- music toggle (js/music.js), bottom-right corner ---------- */
@@ -236,6 +246,7 @@ header.top .brand b { white-space: nowrap; }
   .wrap { grid-template-columns: 1fr; }
   #menuBtn { display: inline-block; }
   #playTop { display: none; }
+  #demoTop { display: none; }
   .music-btn { right: 10px; bottom: 10px; width: 56px; height: 56px; }
   nav.side { display: none; position: static; max-height: none; }
   nav.side.open { display: block; }
