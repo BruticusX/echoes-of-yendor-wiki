@@ -589,7 +589,7 @@
   $("#menuBtn").addEventListener("click", function () { nav.classList.toggle("open"); });
   fetch("data/game.json?v=12").then(function (r) { return r.json(); }).then(function (data) {
     D = data;
-    //the header has room for two buttons next to the demo one's; Instagram and TikTok are on the home page
+    //the header has room for the demo and Google Play buttons; Instagram (and TikTok, if set) are on the home page
     var pt = document.getElementById("playTop"); if (pt) pt.innerHTML = playButton(false);
     var dt = document.getElementById("demoTop"); if (dt) dt.innerHTML = demoButton(false);
     D.metalsSorted = D.materials.filter(function (m) { return m.kind === "metal"; }).sort(function (a, b) { return a.damageMult - b.damageMult; });
