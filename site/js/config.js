@@ -1,9 +1,10 @@
 /* Site settings you may want to change by hand. */
 window.EOY_CONFIG = {
   playStore: {
-    // When the game is live on Google Play, change this to true.
-    // Until then the button says "Coming soon" and doesn't link anywhere.
-    published: false,
+    // true = the game is live on Google Play (live since Dec 3, 2026): the buttons say "Get it on Google Play"
+    // and link to the store page. false = they say "Coming soon" and don't link anywhere.
+    // The browser demo's end screen reads this too.
+    published: true,
     // The store page for the app ID io.github.bruticusx.echoesofyendor (from the game's android/build.gradle)
     url: "https://play.google.com/store/apps/details?id=io.github.bruticusx.echoesofyendor"
   },
@@ -17,8 +18,8 @@ window.EOY_CONFIG = {
   instagram: {
     url: "https://www.instagram.com/bruticusx/"
   },
-  // The TikTok button next to the Instagram button. Set url to "" to hide it.
+  // The TikTok button next to the Instagram button. Hidden (url ""); the account was https://www.tiktok.com/@_bruticusx
   tiktok: {
-    url: "https://www.tiktok.com/@_bruticusx"
+    url: ""
   }
 };
