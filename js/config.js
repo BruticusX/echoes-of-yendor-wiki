@@ -13,7 +13,7 @@ window.EOY_CONFIG = {
   // deploys delete any other folder this repo doesn't track. echoesofyendor.wiki/play/ forwards there. "" hides it.
   demo: {
     url: "https://dl.echoesofyendor.wiki/play/",
-    // The demo's source code (GPLv3), linked from the Demo page and from the demo's end screen. "" hides the link.
+    // The demo's source code (GPLv3), linked from the Demo page. "" hides the link there. (The demo's end screen links to the same file.)
     sourceUrl: "https://dl.echoesofyendor.wiki/play-src/echoes-of-yendor-demo-source.zip"
   },
   // The "Follow for updates" button next to the Google Play button. Set url to "" to hide it.
