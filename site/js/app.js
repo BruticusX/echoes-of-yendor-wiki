@@ -371,14 +371,14 @@
       "<li>Weapon proficiency, durability and the first metals, the same as in the full game</li>" +
       "<li>Works on phones, tablets and computers: tap or click where you want to go</li></ul>";
     h += "<h2>Good to know</h2><ul>" +
-      "<li>The first visit downloads about 26 MB, so give it a moment on mobile data. After that it loads faster.</li>" +
+      "<li>The first visit downloads about 20 MB, so give it a moment on mobile data. After that it loads faster.</li>" +
       "<li>Each visit starts a fresh run, so it's quick to try both heroes.</li>" +
       "<li>Badges and unlocks are left out of the demo. Those belong to the full game.</li></ul>";
     h += "<p>The full game goes all the way down to the Amulet of Yendor and back up again.</p>";
     h += '<div class="play-row">' + playButton(true) + "</div>";
     var src = ((window.EOY_CONFIG && window.EOY_CONFIG.demo) || {}).sourceUrl;
     if (src) h += "<h2>Source code</h2><p>Echoes of Yendor is based on Shattered Pixel Dungeon and is open source under the GPLv3 licence. " +
-      "<a href=\"" + esc(src) + "\">Download the demo's source code</a> (zip, about 32 MB).</p>";
+      "<a href=\"" + esc(src) + "\">Download the demo's source code</a> (zip, about 23 MB).</p>";
     return win(h);
   }
 
