@@ -376,6 +376,9 @@
       "<li>Badges and unlocks are left out of the demo. Those belong to the full game.</li></ul>";
     h += "<p>The full game goes all the way down to the Amulet of Yendor and back up again.</p>";
     h += '<div class="play-row">' + playButton(true) + "</div>";
+    var src = ((window.EOY_CONFIG && window.EOY_CONFIG.demo) || {}).sourceUrl;
+    if (src) h += "<h2>Source code</h2><p>Echoes of Yendor is based on Shattered Pixel Dungeon and is open source under the GPLv3 licence. " +
+      "<a href=\"" + esc(src) + "\">Download the demo's source code</a> (zip, about 32 MB).</p>";
     return win(h);
   }
 

@@ -12,7 +12,9 @@ window.EOY_CONFIG = {
   // The demo's files are uploaded to the download subdomain folder (public_html/dl-files/play/), because site
   // deploys delete any other folder this repo doesn't track. echoesofyendor.wiki/play/ forwards there. "" hides it.
   demo: {
-    url: "https://dl.echoesofyendor.wiki/play/"
+    url: "https://dl.echoesofyendor.wiki/play/",
+    // The demo's source code (GPLv3), linked from the Demo page and from the demo's end screen. "" hides the link.
+    sourceUrl: "https://dl.echoesofyendor.wiki/play-src/echoes-of-yendor-demo-source.zip"
   },
   // The "Follow for updates" button next to the Google Play button. Set url to "" to hide it.
   instagram: {
