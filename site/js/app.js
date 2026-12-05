@@ -65,7 +65,7 @@
   function demoButton(big) {
     var u = demoUrl();
     if (!u) return "";
-    return '<a class="btn on play-btn demo-btn' + (big ? " big" : "") + '" href="' + esc(u) + '" title="Play the first floor of Echoes of Yendor in your browser">' +
+    return '<a class="btn on play-btn demo-btn' + (big ? " big" : "") + '" href="' + esc(u) + '" title="Play the first four floors of Echoes of Yendor in your browser">' +
       DEMO_ICON + '<span class="play-txt"><small>Free in your browser</small><b>Play the Demo</b></span></a>';
   }
 
@@ -361,24 +361,24 @@
   // ---------- browser demo page ----------
   function pageDemo() {
     var h = crumbs([["Home", "#/"], ["Play the Demo"]]) + "<h1>Play the Demo</h1>";
-    h += "<p>Try the first floor of <span class=\"hl\">Echoes of Yendor</span> right in your browser, free and with nothing to install. " +
-      "Pick the <a href=\"#/hero/warrior\">Warrior</a> or the <a href=\"#/hero/mage\">Mage</a>, explore the Sewers, fight your first rats and find your first gear.</p>";
+    h += "<p>Try the first four floors of <span class=\"hl\">Echoes of Yendor</span> right in your browser, free and with nothing to install. " +
+      "Pick the <a href=\"#/hero/warrior\">Warrior</a> or the <a href=\"#/hero/mage\">Mage</a>, explore the Sewers down to the door of its boss, and find your first gear.</p>";
     h += '<div class="play-row">' + demoButton(true) + "</div>";
     h += '<div class="demo-shots">' + img("img/demo/demo_heroes.jpg", "demo-shot wide", "Choosing a hero in the demo") +
       img("img/demo/demo_phone.jpg", "demo-shot tall", "Fighting a rat on floor 1 on a phone") + "</div>";
     h += "<h2>What's in the demo</h2><ul>" +
-      "<li>Floor 1 of the Sewers, with the Warrior or the Mage</li>" +
+      "<li>Floors 1 to 4 of the Sewers, with the Warrior or the Mage. The demo ends at the stairs to the boss.</li>" +
       "<li>Weapon proficiency, durability and the first metals, the same as in the full game</li>" +
       "<li>Works on phones, tablets and computers: tap or click where you want to go</li></ul>";
     h += "<h2>Good to know</h2><ul>" +
-      "<li>The first visit downloads about 20 MB, so give it a moment on mobile data. After that it loads faster.</li>" +
-      "<li>Each visit starts a fresh run, so it's quick to try both heroes.</li>" +
+      "<li>The first visit downloads about 22 MB, so give it a moment on mobile data. After that it loads faster.</li>" +
+      "<li>Each visit starts a fresh run, and a run isn't kept if you close the page, so play it through in one sitting.</li>" +
       "<li>Badges and unlocks are left out of the demo. Those belong to the full game.</li></ul>";
     h += "<p>The full game goes all the way down to the Amulet of Yendor and back up again.</p>";
     h += '<div class="play-row">' + playButton(true) + "</div>";
     var src = ((window.EOY_CONFIG && window.EOY_CONFIG.demo) || {}).sourceUrl;
     if (src) h += "<h2>Source code</h2><p>Echoes of Yendor is based on Shattered Pixel Dungeon and is open source under the GPLv3 licence. " +
-      "<a href=\"" + esc(src) + "\">Download the demo's source code</a> (zip, about 23 MB).</p>";
+      "<a href=\"" + esc(src) + "\">Download the demo's source code</a> (zip, about 24 MB).</p>";
     return win(h);
   }
 
