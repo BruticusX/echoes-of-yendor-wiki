@@ -98,6 +98,7 @@
     h += '<a href="#/">' + img("img/ui/eoy_icon.png") + "Home</a>";
     h += '<a href="#/heroes">' + img("img/heroes/warrior.png") + "Heroes</a>";
     if (demoUrl()) h += '<a href="#/demo">' + img(itemImg("shortsword")) + "Play the Demo</a>";
+    h += '<a href="devlog/">' + img(itemImg("guidebook") || "img/items/guidebook.png") + "Devlog</a>";
     h += "<h4>Items</h4>";
     CAT_ORDER.forEach(function (c) {
       var first = D.items.filter(function (i) { return i.cat === c && i.img; })[0];
