@@ -25,7 +25,12 @@
   function pct(f) { return Math.round(f * 1000) / 10 + "%"; }
   function rnd(x) { return Math.floor(x + 0.5); }
   function byId(list, id) { for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i]; return null; }
-  function img(src, cls, alt) { return src ? '<img class="px ' + (cls || "") + '" src="' + src + '" alt="' + esc(alt || "") + '" loading="lazy">' : ""; }
+  // IMG_V: bump when the game's pictures are re-extracted, so browsers and the host's cache fetch the new ones
+  var IMG_V = "1213";
+  function img(src, cls, alt) {
+    if (src && src.indexOf("//") < 0 && src.indexOf("?") < 0) src += "?v=" + IMG_V;
+    return src ? '<img class="px ' + (cls || "") + '" src="' + src + '" alt="' + esc(alt || "") + '" loading="lazy">' : "";
+  }
   function crumbs(parts) {
     return '<div class="crumbs">' + parts.map(function (p) { return p[1] ? '<a href="' + p[1] + '">' + esc(p[0]) + "</a>" : esc(p[0]); }).join(" &rsaquo; ") + "</div>";
   }
