@@ -370,7 +370,7 @@
       "Pick the <a href=\"#/hero/warrior\">Warrior</a> or the <a href=\"#/hero/mage\">Mage</a>, explore the Sewers down to the door of its boss, and find your first gear.</p>";
     h += '<div class="play-row">' + demoButton(true) + "</div>";
     h += '<div class="demo-shots">' + img("img/demo/demo_heroes.jpg", "demo-shot wide", "Choosing a hero in the demo") +
-      img("img/demo/demo_phone.jpg", "demo-shot tall", "Fighting a rat on floor 1 on a phone") + "</div>";
+      img("img/demo/demo_phone.jpg", "demo-shot tall", "Floor 1 of the demo on a phone") + "</div>";
     h += "<h2>What's in the demo</h2><ul>" +
       "<li>Floors 1 to 4 of the Sewers, with the Warrior or the Mage. The demo ends at the stairs to the boss.</li>" +
       "<li>Weapon proficiency, durability and the first metals, the same as in the full game</li>" +
