@@ -5,6 +5,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Echoes of Yendor</title>
   <entry>
+    <title>Champion's Descent</title>
+    <published>2026-12-13</published>
+    <link href="https://echoesofyendor.wiki/"/>
+    <category term="EOY_ICON: ITEM: 297"/>
+    <summary>Heroes who carry the Amulet out can go back down as champions, keeping their level, talents and gear. The dungeon is deeper and harder, with tougher enemies and a new trick for every boss. Champions can reach level 35, earn purple overcharge stars and a fifth talent tier. Win again to rise a rank, but if a champion falls, they are gone for good. Pick Champion's Descent on the hero select screen.</summary>
+  </entry>
+  <entry>
+    <title>Endless Echoes</title>
+    <published>2026-12-13</published>
+    <link href="https://echoesofyendor.wiki/"/>
+    <category term="EOY_ICON: ICON: STAIRS"/>
+    <summary>A new mode on the main menu: your hero goes down alone and fights without you, even while the game is closed. Up to 12 hours away counts, so come back to claim what they found, level your gear with the blacksmith, and send them deeper. Every Amulet taken starts a harder Echo with better finds.</summary>
+  </entry>
+  <entry>
+    <title>The Rat King Joins the Heroes</title>
+    <published>2026-12-13</published>
+    <link href="https://echoesofyendor.wiki/"/>
+    <category term="EOY_ICON: ITEM: 206"/>
+    <summary>The Rat King is now a hero you can play, leading a guard of rats with his own talents, armor abilities and subclasses. To unlock him, defeat a king without taking his gold. He starts with a royal writ that works only once, so save it for the right moment.</summary>
+  </entry>
+  <entry>
+    <title>Art and Animation Cleanup</title>
+    <published>2026-12-13</published>
+    <link href="https://echoesofyendor.wiki/"/>
+    <category term="EOY_ICON: ITEM: 120"/>
+    <summary>Every hero got an animation and art cleanup, with cleaner outlines and smoother walks, attacks and deaths. Weapons sit in the hand with a real grip and keep their shape at every angle, with new icons to match. Supporters can pick armor looks for every hero on the hero select screen, and all of the game's text has been rewritten to be shorter and clearer.</summary>
+  </entry>
+  <entry>
     <title>Goo's New Arena</title>
     <published>2026-11-26</published>
     <link href="https://echoesofyendor.wiki/"/>

@@ -45,6 +45,8 @@
     ["skills", "Weapon Skills", "skills"],
     ["combat", "Combat & Armor", "roundshield"],
     ["enemies-rules", "Tougher Enemies & Elites", "brute"],
+    ["champions", "Champion's Descent", "dwarfkingsregalia"],
+    ["echoes", "Endless Echoes", "timekeepershourglass"],
     ["changes", "What's New in Echoes", "amulet"]
   ];
 
@@ -128,10 +130,12 @@
       '<canvas class="flame left"></canvas><canvas class="flame right"></canvas>' + img("img/ui/title_logo_glow.png", "logo-glow") + "</div></div>";
     h += '<div class="play-row">' + demoButton(true) + playButton(true) + igButton(true) + ttButton(true) + "</div>";
     h += "<h1>Welcome to the Echoes of Yendor Wiki</h1>";
-    h += "<p><span class=\"hl\">Echoes of Yendor</span> is a roguelike dungeon crawler built on Shattered Pixel Dungeon. Descend through five regions of the dungeon, forge your gear from the metals you find, master your weapons and claim the <a href=\"#/item/amulet\">Amulet of Yendor</a>.</p>";
+    h += "<p><span class=\"hl\">Echoes of Yendor</span> is a roguelike dungeon crawler built on Shattered Pixel Dungeon. Descend through five regions of the dungeon, forge your gear from the metals you find, master your weapons and claim the <a href=\"#/item/amulet\">Amulet of Yendor</a>. Then take your hero back down in <a href=\"#/mechanics/champions\">Champion's Descent</a>, or send one down on their own in <a href=\"#/mechanics/echoes\">Endless Echoes</a>.</p>";
     h += "<p>This wiki covers every hero, item, enemy and system in the game. Stats are pulled straight from the game's own data, so they match what you'll see when you play.</p>";
     h += '<div class="callouts">';
-    [["#/heroes", "img/heroes/warrior.png", "Heroes", "Seven heroes, their subclasses and starting gear"],
+    [["#/heroes", "img/heroes/warrior.png", "Heroes", "Eight heroes, their subclasses and starting gear"],
+     ["#/mechanics/champions", itemImg("dwarfkingsregalia"), "Champion's Descent", "Take a winning hero back down"],
+     ["#/mechanics/echoes", itemImg("timekeepershourglass"), "Endless Echoes", "A hero who descends on their own"],
      ["#/items/melee", itemImg("longsword"), "Weapons", D.items.filter(function (i) { return i.stats && i.cat === "melee"; }).length + " melee weapons, every one in every metal"],
      ["#/items/armor", itemImg("platearmor"), "Armor", "Cloth, leather and metal armor"],
      ["#/enemies/sewers", mobImg("gnoll"), "Bestiary", m + " creatures across the dungeon"],
@@ -366,7 +370,7 @@
       "Pick the <a href=\"#/hero/warrior\">Warrior</a> or the <a href=\"#/hero/mage\">Mage</a>, explore the Sewers down to the door of its boss, and find your first gear.</p>";
     h += '<div class="play-row">' + demoButton(true) + "</div>";
     h += '<div class="demo-shots">' + img("img/demo/demo_heroes.jpg", "demo-shot wide", "Choosing a hero in the demo") +
-      img("img/demo/demo_phone.jpg", "demo-shot tall", "Fighting a rat on floor 1 on a phone") + "</div>";
+      img("img/demo/demo_phone.jpg", "demo-shot tall", "Floor 1 of the demo on a phone") + "</div>";
     h += "<h2>What's in the demo</h2><ul>" +
       "<li>Floors 1 to 4 of the Sewers, with the Warrior or the Mage. The demo ends at the stairs to the boss.</li>" +
       "<li>Weapon proficiency, durability and the first metals, the same as in the full game</li>" +
@@ -466,14 +470,43 @@
           "<li><span class=\"neg\">Parry the first attack</span> made against them and strike back at once. A khopesh hooks their guard aside and skips the parry.</li>" +
           "<li>Give <span class=\"hl\">double experience</span> and drop ingots.</li></ul><p>Bosses, mini-bosses and mimics are never elite.</p>";
         break;
+      case "champions":
+        h += "<p>Champion's Descent is for heroes who have already won. Carry the <a href=\"#/item/amulet\">Amulet of Yendor</a> out of the dungeon and that hero becomes a <span class=\"hl\">champion</span>, ready to go back down.</p>";
+        h += "<h2>Starting a descent</h2><ul><li>On the hero select screen, pick a hero you have won with and choose Champion's Descent. Your champions for that hero are listed there.</li>" +
+          "<li>A champion keeps their level, talents, subclass, armor ability and gear. Weapons and armor start the descent half worn.</li>" +
+          "<li>The Amulet stays with them as a champion's amulet. It charges as they fight and reach new floors, never from waiting, and spends its charge to mend wounds, raise a ward or boost their blows for a short while.</li>" +
+          "<li>Games in Progress marks champion runs, so you can tell them apart from normal ones.</li></ul>";
+        h += "<h2>A harder dungeon</h2><ul><li>Enemies are much stronger, and many carry champion traits that change how they fight.</li>" +
+          "<li>Every boss has a new trick. The Dwarf King's court fights beside him, and some of his summons bring traits of their own.</li></ul>";
+        h += "<h2>Growing stronger</h2><ul><li>Champions keep levelling past 30, up to <span class=\"hl\">level 35</span>, and 5 more for every rank they gain.</li>" +
+          "<li>Each level past 30 gives a champion point, and every boss beaten gives two more.</li>" +
+          "<li>Champion points buy <span class=\"hl\">purple overcharge stars</span>, which push a talent past its usual maximum, and the <span class=\"hl\">fifth talent tier</span> each subclass has.</li>" +
+          "<li><a href=\"#/item/tengumanual\">Tengu's manual</a> lets a champion forget every talent and spend the points again. The <a href=\"#/item/dwarfkingsregalia\">Dwarf King's regalia</a> lets them choose their armor ability again.</li>" +
+          "<li>Artifacts are forged with the rest of the gear, so a champion's artifacts level up again on each descent.</li></ul>";
+        h += "<h2>Winning and falling</h2><ul><li>Win again and the champion <span class=\"hl\">rises a rank</span>, with a higher level cap for the next descent.</li>" +
+          "<li>If a champion falls, they are gone for good, though their gear may turn up as an echo for other heroes.</li></ul>";
+        break;
+      case "echoes":
+        h += "<p>Endless Echoes is a second way to play, from the main menu. Your hero goes down the dungeon <span class=\"hl\">alone and fights without you</span>, even while the game is closed. Come back to see how far they got and to set them up for the next stretch.</p>";
+        h += "<h2>How it works</h2><ul><li>Pick a hero to send down. They stay locked in until they reach the Amulet; only then can you choose another.</li>" +
+          "<li>Time away counts for up to <span class=\"hl\">12 hours</span>. When you return, a report shows the floors covered, creatures beaten, levels gained and the gold and gear found.</li>" +
+          "<li>Fights run on five stats: Attack, Armor, Speed, Magic Attack and Magic Resist. Casters are turned by Magic Resist, heavy hitters by Armor.</li>" +
+          "<li>Creatures use their own signature moves, elites turn up, and bosses fight in phases.</li></ul>";
+        h += "<h2>Gear</h2><ul><li>Each weapon, armor and wand is owned once. Finding the same piece again gives a copy, and copies plus gold raise its level.</li>" +
+          "<li>The blacksmith raises levels for gold, reforges gear in the next material up for favor, and enchants or augments with stones. Selling gear earns favor.</li>" +
+          "<li>Rings and artifacts fill collections that grow stronger as you add to them.</li>" +
+          "<li>A quick belt holds potions and scrolls, and every hero has a special move that charges as they fight.</li></ul>";
+        h += "<h2>Echoes</h2><ul><li>A descent ends on floor 25, when Yog-Dzewa falls and the Amulet is taken. Then the next <span class=\"hl\">Echo</span> begins: the dungeon is harder and the finds are better.</li>" +
+          "<li>Heirlooms you choose carry over to the next Echo, two materials lower but a little stronger each time. Collections and what Echo points bought stay too.</li>" +
+          "<li>Every finished descent is recorded on the Rankings screen, under Descents.</li></ul>";
+        break;
       case "changes":
         h += "<p>Echoes of Yendor is a modification of Shattered Pixel Dungeon v4.0.2 by Evan Debenham, itself based on Pixel Dungeon by Watabou. Below: what's planned next, the update history, and everything Echoes changes.</p>";
         h += "<h2>Coming soon</h2><p>What's planned next. Plans can change as the game grows.</p><ul>" +
-          "<li><span class=\"hl\">Next update:</span> polish and fixes based on your feedback. Reviews and reports help decide what comes first.</li>" +
-          "<li><span class=\"hl\">Later:</span> a new challenge. Heroes who conquer the dungeon and claim the Amulet will have something new to face. More details closer to its release.</li>" +
-          "<li><span class=\"hl\">Later:</span> a new hero to unlock, earned by a feat in the dungeon. More details closer to its release.</li></ul>" +
+          "<li><span class=\"hl\">Next update:</span> polish and fixes based on your feedback, and balance for Champion's Descent and Endless Echoes. Reviews and reports help decide what comes first.</li></ul>" +
           "<p>Ideas or bugs? Leave a review on Google Play.</p>";
         h += "<h2>Update history</h2><ul>" +
+          "<li><span class=\"hl\">Dec 13:</span> <a href=\"#/mechanics/champions\">Champion's Descent</a> takes winning heroes back down as champions. <a href=\"#/mechanics/echoes\">Endless Echoes</a> sends a hero down on their own, even while the game is closed. <a href=\"#/hero/rat_king\">The Rat King</a> is a new hero. Every hero gets an animation and art cleanup, weapons are held at their real size with new icons, supporters get armor looks for every hero, and all of the game's text is rewritten. The Wardhook, Mage's Staff, Pilgrim's Staff and Sickle are retired.</li>" +
           "<li><span class=\"hl\">Nov 26:</span> Goo's arena is larger, with four pillars to hide behind. The Rat King stays put when woken and offers his challenge. Sharper enemy status icons, a Restore Purchases button and neater side buttons. Windows fit the screen in landscape.</li>" +
           "<li><span class=\"hl\">Nov 23:</span> a friendlier tutorial, and fixes.</li>" +
           "<li><span class=\"hl\">Nov 21:</span> sharper graphics and new introductions for each region.</li>" +
@@ -482,7 +515,8 @@
           "<li><span class=\"hl\">Nov 18:</span> unique gear, shields and gloves, and balance changes.</li></ul>";
         h += "<h2>Everything Echoes changes</h2>";
         h += "<h2>Gear &amp; combat</h2><ul><li>No strength requirements. Gear is made of <a href=\"#/mechanics/metals\">metals</a> up to rare umbralite, and every metal works with every weapon type.</li><li>All gear has <a href=\"#/mechanics/durability\">durability</a>.</li><li>Melt gear at the <a href=\"#/mechanics/forging\">furnace</a>, repair and enhance at the anvil. Scrolls of Upgrade are gone; Potions of Strength give +10 max HP.</li><li><a href=\"#/mechanics/proficiency\">Weapon proficiency</a> and <a href=\"#/mechanics/skills\">weapon skills</a>, with glancing blows.</li><li>Shields in an off-hand slot; two-handed weapons.</li><li>Thrown weapons use metals and wear out.</li><li>New weapon and armor types, each with their own perks.</li></ul>";
-        h += "<h2>Heroes</h2><ul><li>Reworked talents for every hero, with a new fourth tier.</li><li>The Mage uses a magic tome of spells with cooldowns, deciphered as he grows stronger.</li><li>The Duelist's talents are built around weapon skills.</li><li>Cleric prayers unlock as he levels.</li><li>A new hero, the Occultist: a curse eater who removes curses from items to power his Cursed Reliquary.</li></ul>";
+        h += "<h2>New ways to play</h2><ul><li><a href=\"#/mechanics/champions\">Champion's Descent</a>: take a winning hero back into a deeper, harder dungeon.</li><li><a href=\"#/mechanics/echoes\">Endless Echoes</a>: a hero who descends on their own, even while the game is closed.</li></ul>";
+        h += "<h2>Heroes</h2><ul><li>A new hero, <a href=\"#/hero/rat_king\">the Rat King</a>: he leads a guard of rats, and is unlocked by defeating a king without taking his gold.</li><li>Reworked talents for every hero, with a new fourth tier.</li><li>The Mage uses a magic tome of spells with cooldowns, deciphered as he grows stronger.</li><li>The Duelist's talents are built around weapon skills.</li><li>Cleric prayers unlock as he levels.</li><li>A new hero, the Occultist: a curse eater who removes curses from items to power his Cursed Reliquary.</li></ul>";
         h += "<h2>Items</h2><ul><li>New scrolls: <a href=\"#/item/scrollofmending\">Mending</a>, <a href=\"#/item/scrolloffocus\">Focus</a> and <a href=\"#/item/scrollofsmelting\">Smelting</a>.</li><li>New enchantments with painted elemental effects.</li><li>Every weapon family has a unique weapon with its own perk, such as <a href=\"#/item/mercy\">Mercy</a>, and there are unique armors too.</li><li>Chests show their contents so you choose what to take.</li></ul>";
         h += "<h2>The dungeon</h2><ul><li><a href=\"#/mechanics/enemies-rules\">Tougher enemies</a> and elites.</li><li>The Blacksmith quest is back to the classic version: mine dark gold from the Caves walls.</li><li>Mimics look exactly like the chest they imitate.</li><li>Goo fights in a larger arena with pillars to hide behind.</li><li>An optional tutorial floor teaches the basics before floor 1.</li></ul>";
         h += "<h2>Art &amp; sound</h2><ul><li>Every hero, creature and boss redrawn in high detail; heroes hold their weapons, shields and tomes.</li><li>High-resolution art for all items, and redrawn tiles for every region.</li><li>A new 31-track soundtrack.</li></ul>";
