@@ -13,8 +13,8 @@ for d in ["items", "mobs", "skills", "ui", "metals"]:
     os.makedirs(os.path.join(IMG, d), exist_ok=True)
 os.makedirs(DATA, exist_ok=True)
 
-# item classes left out of the wiki: drops of the Champion's Descent, which isn't out yet
-HIDDEN_ITEMS = {"DwarfKingsRegalia", "TenguManual"}
+# item classes left out of the wiki: weapons taken out of the game (no longer dropped anywhere)
+HIDDEN_ITEMS = {"Wardhook", "MagesStaff", "PilgrimsStaff", "Sickle"}
 
 def read(p):
     with open(p, encoding="utf-8") as f:
@@ -850,7 +850,7 @@ for it in items:
 
 # heroes
 # frame size comes from each sheet (7 armour rows), so redrawn heroes are picked up automatically
-HERO_FRAMES = {h: None for h in ("warrior", "mage", "rogue", "huntress", "duelist", "cleric", "occultist")}
+HERO_FRAMES = {h: None for h in ("warrior", "mage", "rogue", "huntress", "duelist", "cleric", "occultist", "rat_king")}
 heroes = []
 os.makedirs(os.path.join(IMG, "heroes"), exist_ok=True)
 for h, fr in HERO_FRAMES.items():
