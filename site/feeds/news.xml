@@ -5,6 +5,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Echoes of Yendor</title>
   <entry>
+    <title>What's Next for Echoes</title>
+    <published>2026-12-14</published>
+    <link href="https://echoesofyendor.wiki/"/>
+    <category term="EOY_ICON: ITEM: 61"/>
+    <summary>Online PvP with leaderboards is being designed. More news as it takes shape.</summary>
+  </entry>
+  <entry>
     <title>Champion's Descent</title>
     <published>2026-12-13</published>
     <link href="https://echoesofyendor.wiki/"/>
