@@ -19,7 +19,7 @@ def page(title, body_html, depth=0, noindex=False):
 {robots}<title>{title} – Echoes of Yendor</title>
 <link rel="icon" href="{up}img/ui/eoy_icon.png">
 <link rel="stylesheet" href="{up}css/style.css?v=7">
-<style>.doc{{max-width:900px;margin:24px auto;padding:0 16px}} .doc section{{padding:24px 28px}} .doc table{{border-collapse:collapse}} .doc td,.doc th{{padding:6px 12px;border-bottom:1px solid #555;text-align:left}} .doc a{{overflow-wrap:anywhere}} .doc code{{font-size:.8em;overflow-wrap:break-word}}</style>
+<style>.doc{{max-width:900px;margin:24px auto;padding:0 16px}} .doc section{{padding:24px 28px}} .doc table{{border-collapse:collapse}} .doc td,.doc th{{padding:6px 12px;border-bottom:1px solid #555;text-align:left}} .doc a,.doc p,.doc li{{overflow-wrap:anywhere}} .doc code{{font-size:.8em;overflow-wrap:break-word}}</style>
 </head>
 <body>
 <header class="top">
