@@ -52,9 +52,6 @@ Shattered Pixel Dungeon by Evan Debenham, which is based on Pixel Dungeon by Wat
 <p>Below is the complete source code for each released version, including the files needed to build it.
 Open the folder in Android Studio, or see <code>docs/getting-started-android.md</code> inside the download.</p>
 <table><tr><th>Version</th><th>Released</th><th>Download</th></tr>{rows}</table>
-<p><b>Online play.</b> Yendor Online (duels, Fame, leaderboards) runs on the game's own servers and only accepts the
-official Google Play build. The GPL lets you build and share your own version, but it won't connect to these servers.
-Forks are welcome to add their own online mode with their own backend.</p>
 <p>The Echoes of Yendor&trade; name and logo are not covered by the GPL: versions you publish must use a different
 name and logo. See the <a href="../trademarks.html">name and logo notice</a>.</p>
 """
