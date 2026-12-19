@@ -5,6 +5,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Echoes of Yendor</title>
   <entry>
+    <title>Yendor Online and Yog's Arena</title>
+    <published>2026-12-18</published>
+    <link href="https://echoesofyendor.wiki/"/>
+    <category term="EOY_ICON: ITEM: 61"/>
+    <summary>Yendor Online is here. Pick a finished run as your echo and it fights other players while you're away. Take on their echoes in Yog's Arena to earn Fame and climb from Whisper to Undying. Link Google to keep your unlocks on a new phone. New updates every week, starting with arena coins, an arena shop and direct challenges.</summary>
+  </entry>
+  <entry>
     <title>What's Next for Echoes</title>
     <published>2026-12-14</published>
     <link href="https://echoesofyendor.wiki/"/>
